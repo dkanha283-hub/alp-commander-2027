@@ -1,0 +1,1434 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>ALP COMMANDER 2027 — Railway Prep System</title>
+<meta name="theme-color" content="#0B1120" />
+<link rel="manifest" href="./manifest.json" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-title" content="ALP Commander" />
+<link rel="icon" type="image/jpeg" href="data:image/jpeg;base64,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" />
+<link rel="apple-touch-icon" href="data:image/jpeg;base64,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" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg: #0B1120;
+    --bg-elev: #0F172A;
+    --surface: #131D33;
+    --surface-2: #1A2744;
+    --border: #243554;
+    --text: #F1F5F9;
+    --muted: #94A3B8;
+    --amber: #F59E0B;
+    --amber-soft: rgba(245, 158, 11, 0.14);
+    --sky: #38BDF8;
+    --sky-soft: rgba(56, 189, 248, 0.14);
+    --emerald: #10B981;
+    --emerald-soft: rgba(16, 185, 129, 0.14);
+    --rose: #F43F5E;
+    --rose-soft: rgba(244, 63, 94, 0.14);
+    --violet: #A78BFA;
+    --radius: 14px;
+    --shadow: 0 10px 28px rgba(0, 0, 0, 0.32);
+    --hero-grad: radial-gradient(circle at 85% 20%, rgba(245,158,11,0.18), transparent 46%),
+                 radial-gradient(circle at 12% 85%, rgba(56,189,248,0.14), transparent 42%),
+                 linear-gradient(135deg, #0E172A 0%, #15223D 100%);
+  }
+  [data-theme="light"] {
+    --bg: #F1F5F9;
+    --bg-elev: #FFFFFF;
+    --surface: #FFFFFF;
+    --surface-2: #F8FAFC;
+    --border: #CBD5E1;
+    --text: #0F172A;
+    --muted: #475569;
+    --amber: #D97706;
+    --amber-soft: rgba(217, 119, 6, 0.12);
+    --sky: #0284C7;
+    --sky-soft: rgba(2, 132, 199, 0.11);
+    --emerald: #059669;
+    --emerald-soft: rgba(5, 150, 105, 0.11);
+    --rose: #E11D48;
+    --rose-soft: rgba(225, 29, 72, 0.10);
+    --violet: #7C3AED;
+    --shadow: 0 6px 20px rgba(15, 23, 42, 0.08);
+    --hero-grad: radial-gradient(circle at 88% 18%, rgba(217,119,6,0.14), transparent 45%),
+                 radial-gradient(circle at 10% 88%, rgba(2,132,199,0.11), transparent 42%),
+                 linear-gradient(135deg, #FFFFFF 0%, #EEF2FF 100%);
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body {
+    margin: 0; padding: 0;
+    background: var(--bg); color: var(--text);
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+    font-size: 14px; line-height: 1.5;
+    min-height: 100vh;
+  }
+  .app-shell { display: grid; grid-template-columns: 248px 1fr; min-height: 100vh; }
+  .sidebar {
+    background: var(--bg-elev);
+    border-right: 1px solid var(--border);
+    padding: 16px 12px;
+    display: flex; flex-direction: column; gap: 6px;
+    position: sticky; top: 0; height: 100vh; overflow-y: auto;
+  }
+  .brand {
+    display: flex; align-items: center; gap: 10px;
+    padding: 4px 6px 14px; border-bottom: 1px solid var(--border); margin-bottom: 6px;
+  }
+  .brand img { width: 38px; height: 38px; border-radius: 10px; border: 1px solid var(--amber); }
+  .brand h1 { margin: 0; font-size: 0.96rem; font-weight: 800; letter-spacing: 0.02em; }
+  .brand span { display: block; font-size: 0.69rem; color: var(--amber); font-weight: 600; }
+  .nav-item {
+    display: flex; align-items: center; gap: 10px;
+    width: 100%; border: none; background: transparent;
+    color: var(--muted); font-weight: 600; font-size: 0.85rem;
+    padding: 9px 11px; border-radius: 10px; cursor: pointer; text-align: left;
+    transition: background 0.14s, color 0.14s;
+  }
+  .nav-item:hover { background: var(--surface-2); color: var(--text); }
+  .nav-item.active { background: var(--amber-soft); color: var(--amber); }
+  .nav-item .ico { width: 18px; text-align: center; font-size: 0.95rem; }
+  .sidebar-foot {
+    margin-top: auto; padding-top: 10px; border-top: 1px solid var(--border);
+    display: flex; flex-direction: column; gap: 6px;
+  }
+  .main { padding: 18px 22px 92px; max-width: 1180px; width: 100%; margin: 0 auto; }
+  .topbar {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 10px; flex-wrap: wrap; margin-bottom: 16px;
+  }
+  .topbar h2 { margin: 0; font-size: 1.32rem; font-weight: 800; }
+  .topbar p { margin: 2px 0 0; font-size: 0.8rem; color: var(--muted); }
+  .top-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .btn {
+    border: 1px solid var(--border); background: var(--surface); color: var(--text);
+    padding: 7px 12px; border-radius: 10px; font-weight: 600; font-size: 0.82rem;
+    cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
+    transition: transform 0.1s, border-color 0.15s;
+  }
+  .btn:hover { border-color: var(--amber); }
+  .btn:active { transform: scale(0.97); }
+  .btn-amber { background: var(--amber); color: #0B1120; border-color: var(--amber); font-weight: 700; }
+  .btn-sky { background: var(--sky); color: #0B1120; border-color: var(--sky); font-weight: 700; }
+  .btn-emerald { background: var(--emerald); color: #fff; border-color: var(--emerald); font-weight: 700; }
+  .btn-rose { background: var(--rose); color: #fff; border-color: var(--rose); font-weight: 700; }
+  .btn-sm { padding: 5px 9px; font-size: 0.75rem; border-radius: 8px; }
+  .card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 15px 16px; box-shadow: var(--shadow);
+    margin-bottom: 14px;
+  }
+  .hero {
+    background: var(--hero-grad); border: 1px solid var(--border);
+    border-radius: 16px; padding: 18px 20px; margin-bottom: 14px;
+    display: grid; grid-template-columns: 1fr auto; gap: 16px; align-items: center;
+  }
+  .hero h3 { margin: 0 0 6px; font-size: 1.08rem; font-weight: 700; }
+  .hero p { margin: 0; font-size: 0.86rem; color: var(--muted); max-width: 720px; }
+  .badge {
+    display: inline-flex; align-items: center; gap: 4px;
+    padding: 2px 8px; border-radius: 999px; font-size: 0.71rem; font-weight: 700;
+  }
+  .b-amber { background: var(--amber-soft); color: var(--amber); }
+  .b-sky { background: var(--sky-soft); color: var(--sky); }
+  .b-emerald { background: var(--emerald-soft); color: var(--emerald); }
+  .b-rose { background: var(--rose-soft); color: var(--rose); }
+  .b-muted { background: var(--surface-2); color: var(--muted); border: 1px solid var(--border); }
+  .kpi-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 11px; margin-bottom: 14px; }
+  .kpi {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 13px; padding: 12px 14px;
+  }
+  .kpi .lbl { font-size: 0.72rem; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: 0.03em; }
+  .kpi .val { font-size: 1.42rem; font-weight: 800; margin-top: 3px; font-variant-numeric: tabular-nums; }
+  .kpi .sub { font-size: 0.73rem; color: var(--muted); margin-top: 2px; }
+  .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .card h3 { margin: 0 0 10px; font-size: 0.98rem; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .bar-bg { height: 8px; background: var(--surface-2); border-radius: 999px; overflow: hidden; margin-top: 4px; border: 1px solid var(--border); }
+  .bar-fill { height: 100%; border-radius: 999px; transition: width 0.25s; }
+  .task-row {
+    background: var(--surface-2); border: 1px solid var(--border);
+    border-radius: 12px; padding: 11px 13px; margin-bottom: 8px;
+    display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  }
+  .task-row.done { opacity: 0.72; }
+  .task-row.missed { border-color: var(--rose); background: var(--rose-soft); }
+  .task-title { font-weight: 700; font-size: 0.9rem; margin: 0; }
+  .task-meta { font-size: 0.76rem; color: var(--muted); margin-top: 2px; }
+  .task-actions { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.82rem; }
+  th, td { padding: 8px 7px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
+  th { color: var(--muted); font-size: 0.73rem; text-transform: uppercase; letter-spacing: 0.03em; font-weight: 700; }
+  input, select, textarea {
+    background: var(--surface-2); color: var(--text);
+    border: 1px solid var(--border); border-radius: 9px;
+    padding: 7px 10px; font-family: inherit; font-size: 0.84rem; width: 100%;
+  }
+  input:focus, select:focus, textarea:focus { outline: none; border-color: var(--amber); }
+  label { display: block; font-size: 0.75rem; font-weight: 600; color: var(--muted); margin-bottom: 4px; }
+  .form-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .form-grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+  .warn-banner {
+    background: var(--rose-soft); border: 1px solid var(--rose); border-radius: 11px;
+    padding: 9px 12px; font-size: 0.81rem; margin-bottom: 8px;
+  }
+  .info-banner {
+    background: var(--sky-soft); border: 1px solid var(--sky); border-radius: 11px;
+    padding: 9px 12px; font-size: 0.81rem; margin-bottom: 8px;
+  }
+  .timer-pill {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: var(--surface); border: 1px solid var(--amber);
+    border-radius: 999px; padding: 5px 12px; font-weight: 700; font-size: 0.82rem;
+    font-variant-numeric: tabular-nums;
+  }
+  .modal-backdrop {
+    position: fixed; inset: 0; background: rgba(0, 0, 0, 0.65); z-index: 120;
+    display: flex; align-items: center; justify-content: center; padding: 16px;
+  }
+  .modal {
+    background: var(--bg-elev); border: 1px solid var(--border);
+    border-radius: 16px; max-width: 580px; width: 100%; max-height: 90vh; overflow-y: auto;
+    padding: 18px 20px; box-shadow: 0 24px 60px rgba(0,0,0,0.5);
+  }
+  .modal h3 { margin: 0 0 8px; font-size: 1.08rem; }
+  .chat-box {
+    background: var(--surface-2); border: 1px solid var(--border); border-radius: 12px;
+    padding: 12px; max-height: 360px; overflow-y: auto; display: flex; flex-direction: column; gap: 9px;
+    margin-bottom: 10px;
+  }
+  .msg { padding: 9px 12px; border-radius: 12px; max-width: 88%; font-size: 0.84rem; white-space: pre-wrap; }
+  .msg.user { align-self: flex-end; background: var(--amber); color: #0B1120; font-weight: 600; }
+  .msg.ai { align-self: flex-start; background: var(--surface); border: 1px solid var(--border); }
+  .cbat-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; max-width: 340px; margin: 12px auto; }
+  .cbat-cell {
+    background: var(--surface-2); border: 1px solid var(--border); border-radius: 10px;
+    padding: 14px 6px; text-align: center; font-weight: 800; font-size: 1.15rem;
+  }
+  .mobile-nav {
+    display: none; position: fixed; left: 0; right: 0; bottom: 0; z-index: 80;
+    background: var(--bg-elev); border-top: 1px solid var(--border);
+    padding: 6px 4px calc(6px + env(safe-area-inset-bottom));
+    justify-content: space-around;
+  }
+  .mobile-nav button {
+    border: none; background: transparent; color: var(--muted);
+    font-size: 0.66rem; font-weight: 600; display: flex; flex-direction: column; align-items: center; gap: 2px;
+    padding: 4px 8px; border-radius: 9px; cursor: pointer;
+  }
+  .mobile-nav button.active { color: var(--amber); background: var(--amber-soft); }
+  .hidden { display: none !important; }
+  .scroll-x { overflow-x: auto; }
+  @media (max-width: 900px) {
+    .app-shell { grid-template-columns: 1fr; }
+    .sidebar { display: none; }
+    .mobile-nav { display: flex; }
+    .main { padding: 14px 12px 86px; }
+    .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+    .grid-2, .grid-3, .form-grid, .form-grid-3 { grid-template-columns: 1fr; }
+    .hero { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <div class="brand">
+      <img src="data:image/jpeg;base64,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" alt="ALP Commander 2027" />
+      <div>
+        <h1>ALP COMMANDER</h1>
+        <span>2027 • RRB Prep OS</span>
+      </div>
+    </div>
+    <div id="sidebar-links"></div>
+    <div class="sidebar-foot">
+      <div style="font-size:0.72rem;color:var(--muted);padding:0 6px;">Profile: <strong>ITI Electrician</strong> • OBC-NCL</div>
+      <div style="font-size:0.71rem;color:var(--emerald);padding:0 6px;">● Auto-Saved Locally</div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="topbar">
+      <div>
+        <h2 id="page-title">Dashboard</h2>
+        <p id="page-subtitle">RRB ALP 2027 • Adaptive preparation engine</p>
+      </div>
+      <div class="top-actions">
+        <div id="live-timer-pill" class="timer-pill hidden">
+          <span>⏱</span><span id="timer-readout">00:00</span>
+          <button class="btn btn-sm" id="timer-pause-btn" onclick="pauseResumeTimer()">Pause</button>
+          <button class="btn btn-sm btn-emerald" onclick="finishTimerSession()">Finish</button>
+        </div>
+        <button class="btn" onclick="openRescheduleModal()">↻ Reschedule Missed</button>
+        <button class="btn" id="theme-btn" onclick="toggleTheme()">☀ Light</button>
+      </div>
+    </div>
+
+    <div id="view-dashboard"></div>
+    <div id="view-planner" class="hidden"></div>
+    <div id="view-calendar" class="hidden"></div>
+    <div id="view-syllabus" class="hidden"></div>
+    <div id="view-subjects" class="hidden"></div>
+    <div id="view-mocks" class="hidden"></div>
+    <div id="view-cbat" class="hidden"></div>
+    <div id="view-errors" class="hidden"></div>
+    <div id="view-analytics" class="hidden"></div>
+    <div id="view-advisor" class="hidden"></div>
+    <div id="view-settings" class="hidden"></div>
+  </main>
+</div>
+
+<nav class="mobile-nav" id="mobile-nav"></nav>
+
+<!-- Missed Task Modal -->
+<div class="modal-backdrop hidden" id="missed-modal">
+  <div class="modal">
+    <h3>Report Missed Study Session</h3>
+    <p id="missed-task-label" style="font-size:0.84rem;color:var(--muted);margin:0 0 12px;"></p>
+    <div style="margin-bottom:10px;">
+      <label>Why was this session missed?</label>
+      <select id="missed-reason">
+        <option>External work</option>
+        <option>B.Tech examination</option>
+        <option>Other competitive examination</option>
+        <option>Personal emergency</option>
+        <option>Health or fatigue</option>
+        <option>Insufficient time</option>
+        <option>Difficult topic</option>
+        <option>Lack of motivation</option>
+        <option>Other reason</option>
+      </select>
+    </div>
+    <div style="margin-bottom:14px;">
+      <label>Custom explanation (optional)</label>
+      <textarea id="missed-note" rows="2" placeholder="e.g., Extra lab session ran until 6 PM..."></textarea>
+    </div>
+    <div style="display:flex;gap:8px;justify-content:flex-end;">
+      <button class="btn" onclick="closeModal('missed-modal')">Cancel</button>
+      <button class="btn btn-rose" onclick="confirmMarkMissed()">Mark Missed & Queue</button>
+    </div>
+  </div>
+</div>
+
+<!-- Adaptive Rescheduling Engine Modal -->
+<div class="modal-backdrop hidden" id="reschedule-modal">
+  <div class="modal">
+    <h3>Adaptive Rescheduling Engine</h3>
+    <p style="font-size:0.82rem;color:var(--muted);margin:0 0 12px;">Missed sessions are never silently deleted or marked complete. Preview changes before applying.</p>
+    <div style="margin-bottom:10px;">
+      <label>Select Rescheduling Strategy</label>
+      <div class="grid-3">
+        <button class="btn strat-btn btn-amber" data-strat="Balanced" onclick="previewReschedule('Balanced')">Balanced</button>
+        <button class="btn strat-btn" data-strat="Priority-based" onclick="previewReschedule('Priority-based')">Priority-based</button>
+        <button class="btn strat-btn" data-strat="Intensive" onclick="previewReschedule('Intensive')">Intensive</button>
+      </div>
+    </div>
+    <div id="reschedule-preview"></div>
+    <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:12px;">
+      <button class="btn" onclick="closeModal('reschedule-modal')">Close</button>
+      <button class="btn btn-emerald" id="apply-reschedule-btn" onclick="applyReschedule()">Approve & Apply Revised Timetable</button>
+    </div>
+  </div>
+</div>
+
+<!-- Mobile More Drawer Modal -->
+<div class="modal-backdrop hidden" id="more-modal">
+  <div class="modal">
+    <h3>All Modules</h3>
+    <div class="grid-2" id="more-links"></div>
+    <div style="text-align:right;margin-top:12px;"><button class="btn" onclick="closeModal('more-modal')">Close</button></div>
+  </div>
+</div>
+
+<!-- Log Result / Edit Task Modal -->
+<div class="modal-backdrop hidden" id="result-modal">
+  <div class="modal">
+    <h3>Record Task Progress & Accuracy</h3>
+    <p id="res-task-label" style="font-size:0.83rem;color:var(--muted);margin:0 0 10px;"></p>
+    <div class="form-grid-3">
+      <div><label>Actual Min</label><input type="number" id="res-actual" min="0" /></div>
+      <div><label>Attempted</label><input type="number" id="res-att" min="0" /></div>
+      <div><label>Correct</label><input type="number" id="res-cor" min="0" /></div>
+    </div>
+    <div class="form-grid" style="margin-top:10px;">
+      <div>
+        <label>Status</label>
+        <select id="res-status">
+          <option>Completed</option>
+          <option>Partially completed</option>
+          <option>In progress</option>
+          <option>Not started</option>
+        </select>
+      </div>
+      <div><label>Revision Date</label><input type="date" id="res-rev" /></div>
+    </div>
+    <div style="margin-top:10px;">
+      <label>Notes / Mistakes Made</label>
+      <textarea id="res-notes" rows="2" placeholder="Record weak points or formulas to revisit..."></textarea>
+    </div>
+    <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:14px;">
+      <button class="btn" onclick="closeModal('result-modal')">Cancel</button>
+      <button class="btn btn-emerald" onclick="saveTaskResult()">Save Record</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const NAV_ITEMS = [
+  { id: "dashboard", label: "Dashboard", ico: "▣" },
+  { id: "planner", label: "Daily Planner", ico: "⏱" },
+  { id: "calendar", label: "Calendar", ico: "📅" },
+  { id: "syllabus", label: "Syllabus", ico: "📚" },
+  { id: "subjects", label: "Subjects", ico: "◎" },
+  { id: "mocks", label: "Mock Tests", ico: "📝" },
+  { id: "cbat", label: "CBAT Training", ico: "🧠" },
+  { id: "errors", label: "Error Notebook", ico: "⚠" },
+  { id: "analytics", label: "Analytics", ico: "📈" },
+  { id: "advisor", label: "AI Study Advisor", ico: "✦" },
+  { id: "settings", label: "Settings", ico: "⚙" }
+];
+
+const DEFAULT_SYLLABUS = [
+  // CBT-1 Math
+  { id: "sy1", stage: "CBT-1", subject: "Mathematics", chapter: "Number System", status: "Not started", conf: 2 },
+  { id: "sy2", stage: "CBT-1", subject: "Mathematics", chapter: "Decimals and Fractions", status: "Not started", conf: 2 },
+  { id: "sy3", stage: "CBT-1", subject: "Mathematics", chapter: "LCM and HCF", status: "Not started", conf: 2 },
+  { id: "sy4", stage: "CBT-1", subject: "Mathematics", chapter: "Ratio and Proportion", status: "Not started", conf: 2 },
+  { id: "sy5", stage: "CBT-1", subject: "Mathematics", chapter: "Percentage", status: "Not started", conf: 2 },
+  { id: "sy6", stage: "CBT-1", subject: "Mathematics", chapter: "Profit and Loss", status: "Not started", conf: 2 },
+  { id: "sy7", stage: "CBT-1", subject: "Mathematics", chapter: "Simple and Compound Interest", status: "Not started", conf: 1 },
+  { id: "sy8", stage: "CBT-1", subject: "Mathematics", chapter: "Time and Work", status: "Not started", conf: 2 },
+  { id: "sy9", stage: "CBT-1", subject: "Mathematics", chapter: "Pipes and Cisterns", status: "Not started", conf: 2 },
+  { id: "sy10", stage: "CBT-1", subject: "Mathematics", chapter: "Time, Speed and Distance", status: "Not started", conf: 1 },
+  { id: "sy11", stage: "CBT-1", subject: "Mathematics", chapter: "Algebra", status: "Not started", conf: 2 },
+  { id: "sy12", stage: "CBT-1", subject: "Mathematics", chapter: "Geometry", status: "Not started", conf: 1 },
+  { id: "sy13", stage: "CBT-1", subject: "Mathematics", chapter: "Trigonometry", status: "Not started", conf: 2 },
+  { id: "sy14", stage: "CBT-1", subject: "Mathematics", chapter: "Mensuration", status: "Not started", conf: 1 },
+  { id: "sy15", stage: "CBT-1", subject: "Mathematics", chapter: "Statistics", status: "Not started", conf: 2 },
+  // CBT-1 Reasoning
+  { id: "sy16", stage: "CBT-1", subject: "Reasoning / GA", chapter: "Analogy & Classification", status: "Not started", conf: 3 },
+  { id: "sy17", stage: "CBT-1", subject: "Reasoning / GA", chapter: "Series & Coding-Decoding", status: "Not started", conf: 3 },
+  { id: "sy18", stage: "CBT-1", subject: "Reasoning / GA", chapter: "Direction & Blood Relations", status: "Not started", conf: 3 },
+  { id: "sy19", stage: "CBT-1", subject: "Reasoning / GA", chapter: "Syllogism & Venn Diagrams", status: "Not started", conf: 2 },
+  { id: "sy20", stage: "CBT-1", subject: "Reasoning / GA", chapter: "Mathematical Operations & Non-Verbal", status: "Not started", conf: 3 },
+  { id: "sy21", stage: "CBT-1", subject: "Reasoning / GA", chapter: "Current Affairs, History, Geography, Polity, Economics", status: "Not started", conf: 2 },
+  // CBT-1 GS
+  { id: "sy22", stage: "CBT-1", subject: "General Science / BSE", chapter: "Physics (Class 9–10 Fundamentals)", status: "Not started", conf: 2 },
+  { id: "sy23", stage: "CBT-1", subject: "General Science / BSE", chapter: "Chemistry (Class 9–10 Fundamentals)", status: "Not started", conf: 1 },
+  { id: "sy24", stage: "CBT-1", subject: "General Science / BSE", chapter: "Biology (Class 9–10 Fundamentals)", status: "Not started", conf: 2 },
+  // CBT-2 Part A BSE
+  { id: "sy25", stage: "CBT-2 Part A", subject: "General Science / BSE", chapter: "Engineering Drawing", status: "Not started", conf: 2 },
+  { id: "sy26", stage: "CBT-2 Part A", subject: "General Science / BSE", chapter: "Units and Measurements", status: "Not started", conf: 3 },
+  { id: "sy27", stage: "CBT-2 Part A", subject: "General Science / BSE", chapter: "Work, Power and Energy", status: "Not started", conf: 2 },
+  { id: "sy28", stage: "CBT-2 Part A", subject: "General Science / BSE", chapter: "Heat and Temperature", status: "Not started", conf: 2 },
+  { id: "sy29", stage: "CBT-2 Part A", subject: "General Science / BSE", chapter: "Basic Electricity", status: "Not started", conf: 3 },
+  { id: "sy30", stage: "CBT-2 Part A", subject: "General Science / BSE", chapter: "Simple Machines & Levers", status: "Not started", conf: 2 },
+  { id: "sy31", stage: "CBT-2 Part A", subject: "General Science / BSE", chapter: "Engineering Materials", status: "Not started", conf: 2 },
+  { id: "sy32", stage: "CBT-2 Part A", subject: "General Science / BSE", chapter: "Safety and Environment", status: "Not started", conf: 3 },
+  { id: "sy33", stage: "CBT-2 Part A", subject: "General Science / BSE", chapter: "IT Literacy", status: "Not started", conf: 3 },
+  // CBT-2 Part B ITI Electrician (DGT CTS reference)
+  { id: "sy34", stage: "CBT-2 Part B", subject: "ITI Electrician Part B", chapter: "Electrical Fundamentals (DGT CTS)", status: "Not started", conf: 3 },
+  { id: "sy35", stage: "CBT-2 Part B", subject: "ITI Electrician Part B", chapter: "Electrical Circuits", status: "Not started", conf: 2 },
+  { id: "sy36", stage: "CBT-2 Part B", subject: "ITI Electrician Part B", chapter: "Wiring and Installation", status: "Not started", conf: 2 },
+  { id: "sy37", stage: "CBT-2 Part B", subject: "ITI Electrician Part B", chapter: "Earthing", status: "Not started", conf: 2 },
+  { id: "sy38", stage: "CBT-2 Part B", subject: "ITI Electrician Part B", chapter: "Electrical Measuring Instruments", status: "Not started", conf: 2 },
+  { id: "sy39", stage: "CBT-2 Part B", subject: "ITI Electrician Part B", chapter: "DC Machines", status: "Not started", conf: 2 },
+  { id: "sy40", stage: "CBT-2 Part B", subject: "ITI Electrician Part B", chapter: "AC Machines", status: "Not started", conf: 1 },
+  { id: "sy41", stage: "CBT-2 Part B", subject: "ITI Electrician Part B", chapter: "Transformers", status: "Not started", conf: 2 },
+  { id: "sy42", stage: "CBT-2 Part B", subject: "ITI Electrician Part B", chapter: "Electrical Protection", status: "Not started", conf: 1 },
+  { id: "sy43", stage: "CBT-2 Part B", subject: "ITI Electrician Part B", chapter: "Generation and Distribution", status: "Not started", conf: 1 },
+  { id: "sy44", stage: "CBT-2 Part B", subject: "ITI Electrician Part B", chapter: "Electrical Maintenance & Safety", status: "Not started", conf: 2 },
+  { id: "sy45", stage: "CBT-2 Part B", subject: "ITI Electrician Part B", chapter: "Practical Electrical Applications", status: "Not started", conf: 2 },
+  // CBAT
+  { id: "sy46", stage: "CBAT", subject: "CBAT", chapter: "Memory Test (English)", status: "Not started", conf: 1 },
+  { id: "sy47", stage: "CBAT", subject: "CBAT", chapter: "Observation & Visual Discrimination", status: "Not started", conf: 2 },
+  { id: "sy48", stage: "CBAT", subject: "CBAT", chapter: "Concentration & Following Directions", status: "Not started", conf: 2 },
+  { id: "sy49", stage: "CBAT", subject: "CBAT", chapter: "Information Processing", status: "Not started", conf: 2 },
+  { id: "sy50", stage: "CBAT", subject: "CBAT", chapter: "Table Reading Test", status: "Not started", conf: 1 },
+  { id: "sy51", stage: "CBAT", subject: "CBAT", chapter: "Numerical Interpretation", status: "Not started", conf: 2 },
+  { id: "sy52", stage: "CBAT", subject: "CBAT", chapter: "Speed & Accuracy Drills", status: "Not started", conf: 2 }
+];
+
+const DEFAULT_ALLOC = [
+  { subject: "Mathematics", stage: "CBT-1 / Part A", mins: 35, priority: "High", diff: "Hard", topic: "Percentage & Ratio accuracy drill (15 timed Qs)" },
+  { subject: "Reasoning / GA", stage: "CBT-1 / Part A", mins: 30, priority: "Medium", diff: "Medium", topic: "Series, Syllogism & Railway Current Affairs" },
+  { subject: "General Science / BSE", stage: "CBT-1 / Part A", mins: 35, priority: "High", diff: "Hard", topic: "Units, Work-Power-Energy & NCERT Physics basics" },
+  { subject: "ITI Electrician Part B", stage: "CBT-2 Part B", mins: 55, priority: "Critical", diff: "Hard", topic: "DC Machines & Transformer losses (DGT CTS)" },
+  { subject: "CBAT", stage: "CBAT", mins: 15, priority: "High", diff: "Medium", topic: "English Memory Grid & Table-Reading drill" },
+  { subject: "Revision / Error Notebook", stage: "Revision", mins: 10, priority: "High", diff: "Easy", topic: "Review due spaced-repetition errors" }
+];
+
+function isoDate(offset = 0) {
+  const d = new Date();
+  d.setDate(d.getDate() + offset);
+  return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+}
+
+function uid(p = "id") {
+  return p + "_" + Math.random().toString(36).slice(2, 9);
+}
+
+function makeDefaultTasks(dateStr) {
+  return DEFAULT_ALLOC.map(a => ({
+    id: uid("t"), date: dateStr, subject: a.subject, stage: a.stage,
+    chapter: a.subject, topic: a.topic, planned: a.mins, actual: 0,
+    priority: a.priority, difficulty: a.diff, status: "Not started",
+    attempted: 0, correct: 0, incorrect: 0, notes: "", revDate: isoDate(3)
+  }));
+}
+
+let state = {
+  theme: "dark",
+  view: "dashboard",
+  profile: {
+    exam: "RRB ALP 2027",
+    examDate: "", // nullable until official notification
+    qualification: "ITI Electrician",
+    category: "OBC-NCL",
+    cbatLang: "English",
+    dailyMinutes: 180,
+    intensiveCapMinutes: 240,
+    studyStart: "06:30",
+    studyEnd: "21:00",
+    weakSubjects: ["Mathematics", "General Science / BSE", "ITI Electrician Part B", "CBAT"],
+    reminderTime: "06:30",
+    notificationsEnabled: false
+  },
+  syllabus: DEFAULT_SYLLABUS,
+  tasks: makeDefaultTasks(isoDate(0)),
+  sessions: [],
+  missedTasks: [],
+  rescheduleHistory: [],
+  commitments: [
+    { id: uid("c"), title: "B.Tech 3rd Sem EE Exams (Update exact dates)", type: "B.Tech Exam", date: isoDate(10), start: "09:00", end: "12:00", importance: "Critical", prep: "Keep 45 min/day light ALP revision & auto-recover after exams" }
+  ],
+  mocks: [],
+  errors: [],
+  cbatLogs: [],
+  chat: [
+    { role: "ai", text: "Good morning! I analyze your real stored tasks, accuracy, missed sessions, and commitments — zero fake numbers. Ask me anything like \"Which subject is my weakest?\" or \"Can I finish pending tasks this week?\"" }
+  ]
+};
+
+function save() {
+  try { localStorage.setItem("alp_commander_2027_v1", JSON.stringify(state)); } catch (e) {}
+}
+
+function load() {
+  try {
+    const raw = localStorage.getItem("alp_commander_2027_v1");
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      state = Object.assign(state, parsed);
+      state.profile = Object.assign({
+        exam: "RRB ALP 2027", examDate: "", qualification: "ITI Electrician",
+        category: "OBC-NCL", cbatLang: "English", dailyMinutes: 180,
+        intensiveCapMinutes: 240, studyStart: "06:30", studyEnd: "21:00",
+        weakSubjects: ["Mathematics", "General Science / BSE", "ITI Electrician Part B", "CBAT"],
+        reminderTime: "06:30", notificationsEnabled: false
+      }, parsed.profile || {});
+    }
+  } catch (e) {}
+  document.documentElement.setAttribute("data-theme", state.theme || "dark");
+}
+
+function ensureTodayTasks() {
+  const today = isoDate(0);
+  if (!state.tasks.some(t => t.date === today)) {
+    state.tasks = state.tasks.concat(makeDefaultTasks(today));
+    save();
+  }
+}
+
+function calcAcc(c, att) { return att > 0 ? Math.round((c / att) * 1000) / 10 : 0; }
+function calcNet(c, inc) { return Math.round((c - inc / 3) * 100) / 100; }
+
+function computeStreak() {
+  let streak = 0;
+  for (let i = 0; i < 365; i++) {
+    const d = isoDate(-i);
+    const hasDone = state.tasks.some(t => t.date === d && t.status === "Completed");
+    if (hasDone) streak++;
+    else if (i === 0) continue;
+    else break;
+  }
+  return streak;
+}
+
+function getWarnings() {
+  const warnings = [];
+  const subjects = ["Mathematics", "Reasoning / GA", "General Science / BSE", "ITI Electrician Part B", "CBAT"];
+  subjects.forEach(s => {
+    const st = state.tasks.filter(t => t.subject === s && t.attempted > 0);
+    if (st.length) {
+      const att = st.reduce((a, b) => a + b.attempted, 0);
+      const cor = st.reduce((a, b) => a + b.correct, 0);
+      const acc = calcAcc(cor, att);
+      if (acc < 65) warnings.push(`Low accuracy alert in <strong>${s}</strong> (${acc}%). Slow down and reduce guessing to avoid −1/3 negative marks.`);
+    }
+    const recent3 = [isoDate(0), isoDate(-1), isoDate(-2)];
+    const neglected = !state.tasks.some(t => t.subject === s && recent3.includes(t.date) && (t.status === "Completed" || t.actual > 0));
+    const hasPast = state.tasks.some(t => t.date < isoDate(0));
+    if (hasPast && neglected) warnings.push(`<strong>${s}</strong> has had no completed study in the last 3 days.`);
+  });
+  // Repeated mistake category
+  const catCount = {};
+  state.errors.filter(e => !e.mastered).forEach(e => { catCount[e.category] = (catCount[e.category] || 0) + 1; });
+  Object.entries(catCount).forEach(([cat, cnt]) => {
+    if (cnt >= 3) warnings.push(`Repeated error pattern: <strong>${cnt}× ${cat}</strong> logged in Error Notebook.`);
+  });
+  // Declining mock trend
+  if (state.mocks.length >= 2) {
+    const last = state.mocks[state.mocks.length - 1];
+    const prev = state.mocks[state.mocks.length - 2];
+    if (last.netScore < prev.netScore) warnings.push(`Latest mock net score (${last.netScore}) dropped from previous mock (${prev.netScore}). Review weak chapters.`);
+  }
+  const overdueRev = state.errors.filter(e => !e.mastered && e.revDate <= isoDate(0)).length;
+  if (overdueRev > 0) warnings.push(`${overdueRev} spaced-repetition error card(s) are due for revision today.`);
+  return warnings;
+}
+
+function getReadinessScore() {
+  const todayTasks = state.tasks.filter(t => t.date === isoDate(0));
+  const donePct = todayTasks.length ? (todayTasks.filter(t => t.status === "Completed").length / todayTasks.length) * 100 : 0;
+  const sylDone = state.syllabus.filter(s => s.status === "Completed").length / Math.max(1, state.syllabus.length) * 100;
+  const att = state.tasks.reduce((a, b) => a + b.attempted, 0) + state.mocks.reduce((a, b) => a + b.correct + b.incorrect, 0);
+  const cor = state.tasks.reduce((a, b) => a + b.correct, 0) + state.mocks.reduce((a, b) => a + b.correct, 0);
+  const acc = att > 0 ? (cor / att) * 100 : 0;
+  const score = Math.round(sylDone * 0.45 + acc * 0.35 + donePct * 0.20);
+  return { score, acc: Math.round(acc * 10) / 10, sylDone: Math.round(sylDone * 10) / 10 };
+}
+
+function toggleTheme() {
+  state.theme = state.theme === "dark" ? "light" : "dark";
+  document.documentElement.setAttribute("data-theme", state.theme);
+  save();
+  renderAll();
+}
+
+function go(viewId) {
+  state.view = viewId;
+  NAV_ITEMS.forEach(n => {
+    document.getElementById("view-" + n.id).classList.toggle("hidden", n.id !== viewId);
+  });
+  const item = NAV_ITEMS.find(n => n.id === viewId);
+  document.getElementById("page-title").textContent = item ? item.label : "Dashboard";
+  document.getElementById("theme-btn").textContent = state.theme === "dark" ? "☀ Light" : "🌙 Dark";
+  save();
+  renderNav();
+  renderView(viewId);
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function renderNav() {
+  document.getElementById("sidebar-links").innerHTML = NAV_ITEMS.map(n =>
+    `<button class="nav-item ${state.view === n.id ? "active" : ""}" onclick="go('${n.id}')"><span class="ico">${n.ico}</span><span>${n.label}</span></button>`
+  ).join("");
+  const mobPrimary = ["dashboard", "planner", "syllabus", "errors"];
+  document.getElementById("mobile-nav").innerHTML = mobPrimary.map(id => {
+    const n = NAV_ITEMS.find(x => x.id === id);
+    return `<button class="${state.view === id ? "active" : ""}" onclick="go('${id}')"><span style="font-size:1.1rem">${n.ico}</span><span>${n.label.split(" ")[0]}</span></button>`;
+  }).join("") + `<button onclick="openMoreModal()"><span style="font-size:1.1rem">☰</span><span>More</span></button>`;
+}
+
+function openMoreModal() {
+  document.getElementById("more-links").innerHTML = NAV_ITEMS.map(n =>
+    `<button class="btn ${state.view === n.id ? "btn-amber" : ""}" onclick="closeModal('more-modal');go('${n.id}')">${n.ico} ${n.label}</button>`
+  ).join("");
+  document.getElementById("more-modal").classList.remove("hidden");
+}
+
+function closeModal(id) { document.getElementById(id).classList.add("hidden"); }
+
+// Live Study Timer
+let timer = { taskId: null, seconds: 0, running: false, handle: null };
+
+function startTaskTimer(taskId) {
+  const t = state.tasks.find(x => x.id === taskId);
+  if (!t) return;
+  if (timer.handle) clearInterval(timer.handle);
+  timer = { taskId, seconds: 0, running: true, handle: null };
+  t.status = "In progress";
+  document.getElementById("live-timer-pill").classList.remove("hidden");
+  document.getElementById("timer-pause-btn").textContent = "Pause";
+  timer.handle = setInterval(() => {
+    if (timer.running) {
+      timer.seconds++;
+      const m = Math.floor(timer.seconds / 60), s = timer.seconds % 60;
+      document.getElementById("timer-readout").textContent = String(m).padStart(2, "0") + ":" + String(s).padStart(2, "0");
+    }
+  }, 1000);
+  save(); renderView(state.view);
+}
+
+function pauseResumeTimer() {
+  timer.running = !timer.running;
+  document.getElementById("timer-pause-btn").textContent = timer.running ? "Pause" : "Resume";
+}
+
+function finishTimerSession() {
+  if (timer.handle) clearInterval(timer.handle);
+  const t = state.tasks.find(x => x.id === timer.taskId);
+  const mins = Math.max(1, Math.round(timer.seconds / 60));
+  if (t) {
+    t.actual = (t.actual || 0) + mins;
+    state.sessions.push({ id: uid("ses"), taskId: t.id, subject: t.subject, date: isoDate(0), mins, endedAt: new Date().toISOString() });
+    document.getElementById("live-timer-pill").classList.add("hidden");
+    save();
+    openResultModal(t.id);
+  }
+  timer = { taskId: null, seconds: 0, running: false, handle: null };
+}
+
+// Mark Missed Flow
+let activeMissedId = null;
+function openMissedModal(taskId) {
+  const t = state.tasks.find(x => x.id === taskId);
+  if (!t) return;
+  activeMissedId = taskId;
+  document.getElementById("missed-task-label").textContent = `${t.subject} — ${t.topic} (${t.planned} min)`;
+  document.getElementById("missed-note").value = "";
+  document.getElementById("missed-modal").classList.remove("hidden");
+}
+
+function confirmMarkMissed() {
+  const t = state.tasks.find(x => x.id === activeMissedId);
+  if (!t) return;
+  const reason = document.getElementById("missed-reason").value;
+  const note = document.getElementById("missed-note").value.trim();
+  t.status = "Missed";
+  state.missedTasks.push({ id: uid("ms"), taskId: t.id, subject: t.subject, topic: t.topic, planned: t.planned, date: t.date, reason, note, resolved: false });
+  closeModal("missed-modal");
+  save();
+  renderAll();
+  openRescheduleModal();
+}
+
+// Adaptive Rescheduling Engine (Deterministic!)
+let pendingPlan = null;
+function openRescheduleModal() {
+  document.getElementById("reschedule-modal").classList.remove("hidden");
+  previewReschedule("Balanced");
+}
+
+function getDayCommitmentLoad(dateStr) {
+  return state.commitments.filter(c => c.date === dateStr);
+}
+
+function previewReschedule(strategy) {
+  document.querySelectorAll(".strat-btn").forEach(b => {
+    b.classList.toggle("btn-amber", b.getAttribute("data-strat") === strategy);
+  });
+  const pendingMissed = state.missedTasks.filter(m => !m.resolved);
+  const el = document.getElementById("reschedule-preview");
+  if (!pendingMissed.length) {
+    pendingPlan = null;
+    document.getElementById("apply-reschedule-btn").disabled = true;
+    el.innerHTML = `<div class="info-banner">No unresolved missed sessions right now. Whenever you mark a task <strong>Missed</strong> with a reason, the engine will automatically distribute it across upcoming days without overloading you.</div>`;
+    return;
+  }
+  document.getElementById("apply-reschedule-btn").disabled = false;
+  const capPerDay = strategy === "Intensive" ? state.profile.intensiveCapMinutes : state.profile.dailyMinutes + 35;
+  const items = [...pendingMissed].sort((a, b) => {
+    if (strategy === "Priority-based") {
+      const w = s => state.profile.weakSubjects.includes(s) ? 0 : 1;
+      return w(a.subject) - w(b.subject);
+    }
+    return a.date.localeCompare(b.date);
+  });
+  const changes = [];
+  let cursor = 1;
+  let overflow = 0;
+  items.forEach(m => {
+    // Split long tasks (>45m) into smaller chunks when Balanced
+    const chunks = (strategy === "Balanced" && m.planned > 45)
+      ? [Math.ceil(m.planned / 2), Math.floor(m.planned / 2)]
+      : [m.planned];
+    chunks.forEach((mins, idx) => {
+      let placed = false;
+      for (let step = 0; step < 14; step++) {
+        const dStr = isoDate(cursor + step);
+        const commits = getDayCommitmentLoad(dStr);
+        const blocked = commits.some(c => c.type === "Holiday" || c.importance === "Critical");
+        if (blocked && strategy !== "Intensive") continue;
+        const existingMins = state.tasks.filter(t => t.date === dStr && t.status !== "Missed").reduce((a, b) => a + b.planned, 0)
+          + changes.filter(ch => ch.newDate === dStr).reduce((a, b) => a + b.mins, 0);
+        if (existingMins + mins <= capPerDay) {
+          changes.push({
+            missedId: m.id, taskId: m.taskId, subject: m.subject,
+            topic: chunks.length > 1 ? `${m.topic} (Part ${idx + 1}/${chunks.length})` : m.topic,
+            mins, oldDate: m.date, newDate: dStr, reason: m.reason
+          });
+          placed = true;
+          break;
+        }
+      }
+      if (!placed) overflow += mins;
+    });
+  });
+
+  const why = {
+    "Balanced": "Splits long missed sessions (>45 min) and spreads them evenly across low-load days to prevent burnout and protect sleep.",
+    "Priority-based": "Schedules your weak/high-weightage subjects (Mathematics, Science/BSE, Electrician, CBAT) first on the earliest free days.",
+    "Intensive": `Temporarily raises daily cap up to your approved limit (${state.profile.intensiveCapMinutes} min/day) to clear backlog faster.`
+  }[strategy];
+
+  pendingPlan = { strategy, why, changes, overflow };
+  const rows = changes.map(c => `<tr><td>${c.subject}</td><td>${c.topic}</td><td>${c.mins}m</td><td>${c.oldDate} → <strong>${c.newDate}</strong></td><td><span class="badge b-muted">${c.reason}</span></td></tr>`).join("");
+  el.innerHTML = `
+    <div class="info-banner"><strong>Why ${strategy}:</strong> ${why}</div>
+    ${overflow > 0 ? `<div class="warn-banner">Honest capacity warning: ${overflow} min could not fit in the next 14 days without overloading. Proposed extended window: +${Math.ceil(overflow / 35)} extra day(s).</div>` : ""}
+    <div class="scroll-x"><table><thead><tr><th>Subject</th><th>Topic</th><th>Min</th><th>Schedule Move</th><th>Reason</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+}
+
+function applyReschedule() {
+  if (!pendingPlan || !pendingPlan.changes.length) return;
+  pendingPlan.changes.forEach(ch => {
+    const orig = state.tasks.find(t => t.id === ch.taskId);
+    if (orig) orig.status = "Rescheduled";
+    state.tasks.push({
+      id: uid("t"), date: ch.newDate, subject: ch.subject, stage: orig ? orig.stage : "CBT-1",
+      chapter: ch.subject, topic: ch.topic, planned: ch.mins, actual: 0,
+      priority: "High", difficulty: orig ? orig.difficulty : "Medium",
+      status: "Not started", attempted: 0, correct: 0, incorrect: 0,
+      notes: `Rescheduled from ${ch.oldDate} (${ch.reason})`, revDate: isoDate(3)
+    });
+    const m = state.missedTasks.find(x => x.id === ch.missedId);
+    if (m) m.resolved = true;
+  });
+  state.rescheduleHistory.unshift({
+    id: uid("rh"), date: new Date().toLocaleString(), strategy: pendingPlan.strategy,
+    count: pendingPlan.changes.length, why: pendingPlan.why
+  });
+  pendingPlan = null;
+  closeModal("reschedule-modal");
+  save();
+  renderAll();
+}
+
+// Task Result Modal
+let activeResId = null;
+function openResultModal(taskId) {
+  const t = state.tasks.find(x => x.id === taskId);
+  if (!t) return;
+  activeResId = taskId;
+  document.getElementById("res-task-label").textContent = `${t.subject} — ${t.topic}`;
+  document.getElementById("res-actual").value = t.actual || t.planned;
+  document.getElementById("res-att").value = t.attempted || 0;
+  document.getElementById("res-cor").value = t.correct || 0;
+  document.getElementById("res-status").value = t.status === "Not started" ? "Completed" : t.status;
+  document.getElementById("res-rev").value = t.revDate || isoDate(3);
+  document.getElementById("res-notes").value = t.notes || "";
+  document.getElementById("result-modal").classList.remove("hidden");
+}
+
+function saveTaskResult() {
+  const t = state.tasks.find(x => x.id === activeResId);
+  if (!t) return;
+  const att = Math.max(0, parseInt(document.getElementById("res-att").value, 10) || 0);
+  const cor = Math.min(att, Math.max(0, parseInt(document.getElementById("res-cor").value, 10) || 0));
+  t.actual = Math.max(0, parseInt(document.getElementById("res-actual").value, 10) || 0);
+  t.attempted = att; t.correct = cor; t.incorrect = att - cor;
+  t.status = document.getElementById("res-status").value;
+  t.revDate = document.getElementById("res-rev").value || isoDate(3);
+  t.notes = document.getElementById("res-notes").value.trim();
+  closeModal("result-modal");
+  save();
+  renderAll();
+}
+
+function renderTaskCard(t) {
+  const badgeCls = t.status === "Completed" ? "b-emerald" : t.status === "Missed" ? "b-rose" : t.status === "In progress" ? "b-sky" : "b-muted";
+  const acc = t.attempted > 0 ? `${calcAcc(t.correct, t.attempted)}% acc` : "No Qs logged";
+  return `<div class="task-row ${t.status === "Completed" ? "done" : ""} ${t.status === "Missed" ? "missed" : ""}">
+    <div style="flex:1;min-width:200px;">
+      <p class="task-title">${t.subject} — ${t.topic}</p>
+      <div class="task-meta">${t.stage} • ${t.planned}m planned / ${t.actual}m actual • ${acc} • <span class="badge ${badgeCls}">${t.status}</span></div>
+      ${t.notes ? `<div class="task-meta" style="color:var(--amber);">Note: ${t.notes}</div>` : ""}
+    </div>
+    <div class="task-actions">
+      ${t.status !== "Completed" ? `<button class="btn btn-sm btn-sky" onclick="startTaskTimer('${t.id}')">▶ Start</button>` : ""}
+      <button class="btn btn-sm btn-emerald" onclick="openResultModal('${t.id}')">✓ Log</button>
+      ${t.status !== "Completed" && t.status !== "Missed" ? `<button class="btn btn-sm btn-rose" onclick="openMissedModal('${t.id}')">Missed</button>` : ""}
+    </div>
+  </div>`;
+}
+
+// ---------- VIEW RENDERERS ----------
+function renderDashboard() {
+  const today = isoDate(0);
+  const todayTasks = state.tasks.filter(t => t.date === today);
+  const planned = todayTasks.reduce((a, b) => a + b.planned, 0);
+  const actual = todayTasks.reduce((a, b) => a + b.actual, 0);
+  const done = todayTasks.filter(t => t.status === "Completed").length;
+  const pending = todayTasks.filter(t => ["Not started", "In progress", "Partially completed"].includes(t.status)).length;
+  const overdue = state.tasks.filter(t => t.date < today && ["Not started", "Missed", "Partially completed"].includes(t.status)).length;
+  const weekDates = [0, -1, -2, -3, -4, -5, -6].map(isoDate);
+  const weekTasks = state.tasks.filter(t => weekDates.includes(t.date));
+  const weekPct = weekTasks.length ? Math.round(weekTasks.filter(t => t.status === "Completed").length / weekTasks.length * 100) : 0;
+  const { score, acc, sylDone } = getReadinessScore();
+  const warnings = getWarnings();
+  const nextMock = state.mocks.length ? `Last: ${state.mocks[state.mocks.length - 1].type} (${state.mocks[state.mocks.length - 1].netScore} net)` : "Schedule CBT-1 Diagnostic";
+  const dueRevs = state.errors.filter(e => !e.mastered && e.revDate <= today).length;
+  const unresolvedMissed = state.missedTasks.filter(m => !m.resolved).length;
+
+  const examNote = state.profile.examDate
+    ? `Target Exam Date: ${state.profile.examDate}`
+    : "Official 2027 notification date not set (update in Settings when announced)";
+
+  const subjStats = ["Mathematics", "Reasoning / GA", "General Science / BSE", "ITI Electrician Part B", "CBAT"].map(s => {
+    const chs = state.syllabus.filter(x => x.subject === s);
+    const pct = chs.length ? Math.round(chs.filter(x => x.status === "Completed").length / chs.length * 100) : 0;
+    const isWeak = state.profile.weakSubjects.includes(s);
+    return `<div style="margin-bottom:9px;">
+      <div style="display:flex;justify-content:space-between;font-size:0.81rem;">
+        <span><strong>${s}</strong> ${isWeak ? '<span class="badge b-amber">Priority</span>' : ""}</span><span>${pct}%</span>
+      </div>
+      <div class="bar-bg"><div class="bar-fill" style="width:${pct}%;background:${isWeak ? "var(--amber)" : "var(--sky)"};"></div></div>
+    </div>`;
+  }).join("");
+
+  document.getElementById("view-dashboard").innerHTML = `
+    <div class="hero">
+      <div>
+        <span class="badge b-amber" style="margin-bottom:6px;">✦ AI DAILY BRIEFING • ${today}</span>
+        <h3>Good morning! Here is your preparation plan for today.</h3>
+        <p>You have <strong>${pending} pending session(s)</strong> (${planned} min planned) led by <strong>ITI Electrician Part B (55m)</strong>, <strong>Mathematics (35m)</strong>, and <strong>Science/BSE (35m)</strong>. ${dueRevs} error card(s) due for revision${unresolvedMissed ? ` and <strong>${unresolvedMissed} missed session(s) waiting to reschedule</strong>` : ""}. ${examNote}.</p>
+      </div>
+      <div style="text-align:center;min-width:120px;">
+        <div style="font-size:2.1rem;font-weight:800;color:var(--amber);">${score}%</div>
+        <div style="font-size:0.74rem;color:var(--muted);font-weight:600;">EXAM READINESS</div>
+      </div>
+    </div>
+
+    ${warnings.slice(0, 3).map(w => `<div class="warn-banner">⚠ ${w}</div>`).join("")}
+
+    <div class="kpi-grid">
+      <div class="kpi"><div class="lbl">Planned / Actual</div><div class="val">${planned}m <span style="font-size:1rem;color:var(--sky)">/ ${actual}m</span></div><div class="sub">Daily target: ${state.profile.dailyMinutes}m</div></div>
+      <div class="kpi"><div class="lbl">Completed / Pending</div><div class="val" style="color:var(--emerald)">${done} <span style="color:var(--muted);font-size:1rem">/ ${pending}</span></div><div class="sub">${overdue} overdue task(s)</div></div>
+      <div class="kpi"><div class="lbl">Streak / Weekly</div><div class="val" style="color:var(--amber)">${computeStreak()}d <span style="font-size:1rem;color:var(--text)">${weekPct}%</span></div><div class="sub">Overall accuracy: ${acc}%</div></div>
+      <div class="kpi"><div class="lbl">Revisions / Mock</div><div class="val">${dueRevs} <span style="font-size:0.9rem;color:var(--sky)">due</span></div><div class="sub">${nextMock}</div></div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3>Today's Schedule <button class="btn btn-sm" onclick="go('planner')">Open Planner</button></h3>
+        ${todayTasks.map(renderTaskCard).join("")}
+      </div>
+      <div>
+        <div class="card">
+          <h3>Subject-Wise Syllabus Progress <span class="badge b-sky">${sylDone}% total</span></h3>
+          ${subjStats}
+        </div>
+        <div class="card">
+          <h3>Quick Actions</h3>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button class="btn btn-amber" onclick="openRescheduleModal()">↻ Adaptive Reschedule</button>
+            <button class="btn" onclick="go('cbat')">🧠 Run CBAT Drill</button>
+            <button class="btn" onclick="go('mocks')">📝 Log Mock Test</button>
+            <button class="btn" onclick="go('errors')">⚠ Add Error Card</button>
+          </div>
+        </div>
+      </div>
+    </div>`;
+}
+
+function renderPlanner() {
+  const today = isoDate(0);
+  const todayTasks = state.tasks.filter(t => t.date === today);
+  const upcoming = state.tasks.filter(t => t.date > today).sort((a, b) => a.date.localeCompare(b.date));
+  document.getElementById("view-planner").innerHTML = `
+    <div class="card">
+      <h3>Add Custom Study Session</h3>
+      <div class="form-grid-3">
+        <div><label>Date</label><input type="date" id="pl-date" value="${today}" /></div>
+        <div><label>Subject</label><select id="pl-subj"><option>Mathematics</option><option>Reasoning / GA</option><option>General Science / BSE</option><option>ITI Electrician Part B</option><option>CBAT</option><option>Revision / Error Notebook</option></select></div>
+        <div><label>Duration (min)</label><input type="number" id="pl-min" value="35" min="5" max="180" /></div>
+      </div>
+      <div class="form-grid" style="margin-top:8px;">
+        <div><label>Topic</label><input id="pl-topic" placeholder="e.g., Trigonometry heights & distances" /></div>
+        <div><label>Priority</label><select id="pl-prio"><option>Critical</option><option selected>High</option><option>Medium</option><option>Low</option></select></div>
+      </div>
+      <div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap;">
+        <button class="btn btn-amber" onclick="addPlannerTask()">+ Add Session</button>
+        <button class="btn" onclick="regenerateTodayPlan()">↻ Regenerate Default 180m</button>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Today (${today}) — ${todayTasks.reduce((a,b)=>a+b.planned,0)} min planned</h3>
+      ${todayTasks.map(renderTaskCard).join("")}
+    </div>
+    <div class="card">
+      <h3>Upcoming Rescheduled & Planned Sessions (${upcoming.length})</h3>
+      ${upcoming.length ? upcoming.map(t => `<div class="task-row"><div><p class="task-title">${t.date} • ${t.subject} — ${t.topic}</p><div class="task-meta">${t.planned}m • ${t.status}</div></div><button class="btn btn-sm btn-emerald" onclick="openResultModal('${t.id}')">Log</button></div>`).join("") : `<p style="color:var(--muted);margin:0;">No future overflow tasks queued yet.</p>`}
+    </div>
+    <div class="card">
+      <h3>Rescheduling Audit History (${state.rescheduleHistory.length})</h3>
+      ${state.rescheduleHistory.length ? state.rescheduleHistory.map(h => `<div class="task-meta" style="padding:6px 0;border-bottom:1px solid var(--border);"><strong>${h.strategy}</strong> • ${h.count} session(s) moved on ${h.date} — ${h.why}</div>`).join("") : `<p style="color:var(--muted);margin:0;">All rescheduling decisions will be permanently logged here.</p>`}
+    </div>`;
+}
+
+function addPlannerTask() {
+  const date = document.getElementById("pl-date").value || isoDate(0);
+  const subject = document.getElementById("pl-subj").value;
+  const mins = Math.max(5, parseInt(document.getElementById("pl-min").value, 10) || 30);
+  const topic = document.getElementById("pl-topic").value.trim() || `${subject} Practice`;
+  const priority = document.getElementById("pl-prio").value;
+  state.tasks.push({ id: uid("t"), date, subject, stage: subject.includes("Part B") ? "CBT-2 Part B" : subject === "CBAT" ? "CBAT" : "CBT-1", chapter: subject, topic, planned: mins, actual: 0, priority, difficulty: "Medium", status: "Not started", attempted: 0, correct: 0, incorrect: 0, notes: "", revDate: isoDate(3) });
+  save(); renderPlanner();
+}
+
+function regenerateTodayPlan() {
+  const today = isoDate(0);
+  const keep = state.tasks.filter(t => !(t.date === today && t.status === "Not started"));
+  state.tasks = keep.concat(makeDefaultTasks(today));
+  save(); renderPlanner();
+}
+
+function renderCalendar() {
+  const rows = state.commitments.sort((a,b)=>a.date.localeCompare(b.date)).map(c => `<tr>
+    <td><strong>${c.date}</strong><br/><span class="task-meta">${c.start||""}–${c.end||""}</span></td>
+    <td><strong>${c.title}</strong><br/><span class="task-meta">${c.prep||""}</span></td>
+    <td><span class="badge ${c.type === "Holiday" ? "b-emerald" : "b-amber"}">${c.type}</span></td>
+    <td><span class="badge ${c.importance === "Critical" ? "b-rose" : "b-sky"}">${c.importance}</span></td>
+    <td><button class="btn btn-sm btn-rose" onclick="delCommitment('${c.id}')">Remove</button></td>
+  </tr>`).join("");
+  document.getElementById("view-calendar").innerHTML = `
+    <div class="card">
+      <h3>Add External Commitment / Exam / Holiday</h3>
+      <div class="form-grid-3">
+        <div><label>Title</label><input id="cm-title" placeholder="e.g., B.Tech EM-I Exam / Lab Work" /></div>
+        <div><label>Type</label><select id="cm-type"><option>B.Tech Exam</option><option>GATE Prep</option><option>Other Exam</option><option>Lab/Work</option><option>Personal</option><option>Holiday</option></select></div>
+        <div><label>Importance</label><select id="cm-imp"><option>Critical</option><option selected>High</option><option>Medium</option><option>Low</option></select></div>
+      </div>
+      <div class="form-grid-3" style="margin-top:8px;">
+        <div><label>Date</label><input type="date" id="cm-date" value="${isoDate(3)}" /></div>
+        <div><label>Start Time</label><input type="time" id="cm-start" value="09:00" /></div>
+        <div><label>End Time</label><input type="time" id="cm-end" value="12:00" /></div>
+      </div>
+      <div style="margin-top:8px;"><label>Preparation / Recovery Notes</label><input id="cm-prep" placeholder="e.g., Temporarily reduce ALP to 45m/day before exam, then recover" /></div>
+      <button class="btn btn-amber" style="margin-top:10px;" onclick="addCommitment()">+ Save Commitment</button>
+    </div>
+    <div class="card">
+      <h3>External Commitments Protected by Scheduler</h3>
+      <p class="task-meta" style="margin-top:0;">Dates marked <strong>Holiday</strong> or <strong>Critical</strong> are automatically skipped by Balanced and Priority-based rescheduling.</p>
+      <div class="scroll-x"><table><thead><tr><th>Date & Time</th><th>Commitment</th><th>Type</th><th>Importance</th><th></th></tr></thead><tbody>${rows}</tbody></table></div>
+    </div>`;
+}
+
+function addCommitment() {
+  const title = document.getElementById("cm-title").value.trim();
+  if (!title) return;
+  state.commitments.push({
+    id: uid("c"), title, type: document.getElementById("cm-type").value,
+    importance: document.getElementById("cm-imp").value, date: document.getElementById("cm-date").value || isoDate(1),
+    start: document.getElementById("cm-start").value, end: document.getElementById("cm-end").value,
+    prep: document.getElementById("cm-prep").value.trim()
+  });
+  save(); renderCalendar();
+}
+
+function delCommitment(id) {
+  state.commitments = state.commitments.filter(c => c.id !== id);
+  save(); renderCalendar();
+}
+
+let sylFilter = "All";
+function renderSyllabus() {
+  const stages = ["All", "CBT-1", "CBT-2 Part A", "CBT-2 Part B", "CBAT"];
+  const items = sylFilter === "All" ? state.syllabus : state.syllabus.filter(s => s.stage === sylFilter);
+  const rows = items.map(s => `<tr>
+    <td><span class="badge b-sky">${s.stage}</span></td>
+    <td><strong>${s.subject}</strong></td>
+    <td>${s.chapter}</td>
+    <td><select onchange="updSylStatus('${s.id}', this.value)" style="width:auto;">
+      ${["Not started","In progress","Completed"].map(st=>`<option ${s.status===st?"selected":""}>${st}</option>`).join("")}
+    </select></td>
+    <td><select onchange="updSylConf('${s.id}', this.value)" style="width:auto;">
+      ${[1,2,3,4,5].map(c=>`<option value="${c}" ${s.conf===c?"selected":""}>${c}/5</option>`).join("")}
+    </select></td>
+  </tr>`).join("");
+  document.getElementById("view-syllabus").innerHTML = `
+    <div class="card">
+      <h3>Syllabus Management (CBT-1, CBT-2 Part A/B DGT CTS, CBAT)</h3>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+        ${stages.map(st=>`<button class="btn btn-sm ${sylFilter===st?"btn-amber":""}" onclick="sylFilter='${st}';renderSyllabus();">${st}</button>`).join("")}
+      </div>
+      <div class="form-grid-3" style="margin-bottom:10px;">
+        <select id="sy-stage"><option>CBT-2 Part B</option><option>CBT-1</option><option>CBT-2 Part A</option><option>CBAT</option></select>
+        <input id="sy-subj" placeholder="Subject (e.g., ITI Electrician Part B)" />
+        <div style="display:flex;gap:6px;"><input id="sy-chap" placeholder="Add official chapter/subtopic" /><button class="btn btn-amber" onclick="addSyllabusChapter()">+</button></div>
+      </div>
+      <div class="scroll-x"><table><thead><tr><th>Stage</th><th>Subject</th><th>Chapter / Topic</th><th>Status</th><th>Confidence</th></tr></thead><tbody>${rows}</tbody></table></div>
+    </div>`;
+}
+
+function updSylStatus(id, val) { const x = state.syllabus.find(s=>s.id===id); if (x) { x.status = val; save(); } }
+function updSylConf(id, val) { const x = state.syllabus.find(s=>s.id===id); if (x) { x.conf = parseInt(val,10); save(); } }
+function addSyllabusChapter() {
+  const ch = document.getElementById("sy-chap").value.trim();
+  if (!ch) return;
+  state.syllabus.push({ id: uid("sy"), stage: document.getElementById("sy-stage").value, subject: document.getElementById("sy-subj").value.trim() || "ITI Electrician Part B", chapter: ch, status: "Not started", conf: 2 });
+  save(); renderSyllabus();
+}
+
+function renderSubjects() {
+  const subs = ["Mathematics", "Reasoning / GA", "General Science / BSE", "ITI Electrician Part B", "CBAT"];
+  document.getElementById("view-subjects").innerHTML = `<div class="grid-2">` + subs.map(s => {
+    const chs = state.syllabus.filter(x => x.subject === s);
+    const done = chs.filter(x => x.status === "Completed").length;
+    const pct = chs.length ? Math.round(done / chs.length * 100) : 0;
+    const ts = state.tasks.filter(t => t.subject === s);
+    const att = ts.reduce((a,b)=>a+b.attempted,0);
+    const cor = ts.reduce((a,b)=>a+b.correct,0);
+    const acc = calcAcc(cor, att);
+    const mins = ts.reduce((a,b)=>a+b.actual,0);
+    return `<div class="card">
+      <h3>${s} ${state.profile.weakSubjects.includes(s)?'<span class="badge b-amber">Weak / Priority</span>':""}</h3>
+      <div class="bar-bg"><div class="bar-fill" style="width:${pct}%;background:var(--amber);"></div></div>
+      <div class="grid-3" style="margin-top:10px;text-align:center;">
+        <div><div style="font-size:1.15rem;font-weight:800;">${done}/${chs.length}</div><div class="task-meta">Chapters</div></div>
+        <div><div style="font-size:1.15rem;font-weight:800;color:var(--sky);">${acc}%</div><div class="task-meta">Accuracy</div></div>
+        <div><div style="font-size:1.15rem;font-weight:800;color:var(--emerald);">${mins}m</div><div class="task-meta">Logged Time</div></div>
+      </div>
+    </div>`;
+  }).join("") + `</div>`;
+}
+
+function renderMocks() {
+  const rows = state.mocks.map(m => `<tr>
+    <td><strong>${m.date}</strong></td><td><span class="badge b-sky">${m.type}</span></td>
+    <td>${m.total}</td><td>${m.correct} / ${m.incorrect}</td>
+    <td><strong>${m.netScore}</strong></td><td>${m.accuracy}%</td><td>${m.weak||"—"}</td>
+  </tr>`).join("");
+  document.getElementById("view-mocks").innerHTML = `
+    <div class="card">
+      <h3>Record Mock Examination (Auto Net Score = Correct − Incorrect/3)</h3>
+      <div class="form-grid-3">
+        <div><label>Type</label><select id="mk-type"><option>CBT-1</option><option>CBT-2 Part A</option><option>CBT-2 Part B</option><option>CBAT</option></select></div>
+        <div><label>Date</label><input type="date" id="mk-date" value="${isoDate(0)}" /></div>
+        <div><label>Total Qs</label><input type="number" id="mk-tot" value="75" /></div>
+      </div>
+      <div class="form-grid-3" style="margin-top:8px;">
+        <div><label>Correct</label><input type="number" id="mk-cor" value="45" /></div>
+        <div><label>Incorrect</label><input type="number" id="mk-inc" value="15" /></div>
+        <div><label>Time Taken (min)</label><input type="number" id="mk-time" value="58" /></div>
+      </div>
+      <div style="margin-top:8px;"><label>Weak Chapters Identified</label><input id="mk-weak" placeholder="e.g., Time-Speed-Distance, AC Machines" /></div>
+      <button class="btn btn-amber" style="margin-top:10px;" onclick="addMockTest()">+ Save Mock & Generate Corrective Task</button>
+    </div>
+    <div class="card">
+      <h3>Mock Test History (${state.mocks.length})</h3>
+      ${state.mocks.length ? `<div class="scroll-x"><table><thead><tr><th>Date</th><th>Stage</th><th>Total</th><th>C / I</th><th>Net Score</th><th>Accuracy</th><th>Weak Chapters</th></tr></thead><tbody>${rows}</tbody></table></div>` : `<p style="color:var(--muted);margin:0;">Log your first mock test to activate accuracy trend analysis and automatic corrective task creation.</p>`}
+    </div>`;
+}
+
+function addMockTest() {
+  const type = document.getElementById("mk-type").value;
+  const date = document.getElementById("mk-date").value || isoDate(0);
+  const total = Math.max(1, parseInt(document.getElementById("mk-tot").value, 10) || 75);
+  const correct = Math.max(0, parseInt(document.getElementById("mk-cor").value, 10) || 0);
+  const incorrect = Math.max(0, parseInt(document.getElementById("mk-inc").value, 10) || 0);
+  const time = parseInt(document.getElementById("mk-time").value, 10) || 0;
+  const weak = document.getElementById("mk-weak").value.trim() || "Mixed weak areas";
+  const acc = calcAcc(correct, correct + incorrect);
+  const netScore = calcNet(correct, incorrect);
+  state.mocks.push({ id: uid("mk"), type, date, total, correct, incorrect, unattempted: Math.max(0, total - correct - incorrect), time, accuracy: acc, netScore, weak });
+  // Auto-add corrective study task
+  state.tasks.push({ id: uid("t"), date: isoDate(1), subject: type.includes("Part B") ? "ITI Electrician Part B" : "Mathematics", stage: type, chapter: weak, topic: `Mock Corrective Drill: ${weak} (${acc}% acc)`, planned: 40, actual: 0, priority: "Critical", difficulty: "Hard", status: "Not started", attempted: 0, correct: 0, incorrect: 0, notes: `Auto-added from ${type} mock (${netScore} net)`, revDate: isoDate(3) });
+  save(); renderMocks();
+}
+
+// CBAT Interactive Memory Drill
+let cbatGame = { phase: "idle", nums: [], targetIdx: 0, startedAt: 0 };
+function renderCbat() {
+  const logRows = state.cbatLogs.slice(0, 8).map(l => `<tr><td>${l.date}</td><td>${l.drill}</td><td>${l.result}</td><td>${l.secs}s</td></tr>`).join("");
+  let stageHtml = "";
+  if (cbatGame.phase === "idle") {
+    stageHtml = `<p style="color:var(--muted);">Language: <strong>English</strong>. Memorize a 4×2 number-code grid for 6 seconds, then recall the requested code quickly.</p><button class="btn btn-amber" onclick="startCbatMemory()">▶ Start Memory Grid Drill</button>`;
+  } else if (cbatGame.phase === "show") {
+    stageHtml = `<p><strong>Memorize these 8 codes (6 seconds):</strong></p><div class="cbat-grid">${cbatGame.nums.map((n,i)=>`<div class="cbat-cell"><div style="font-size:0.68rem;color:var(--muted)">Box ${i+1}</div>${n}</div>`).join("")}</div>`;
+  } else if (cbatGame.phase === "ask") {
+    stageHtml = `<p><strong>What number was in Box ${cbatGame.targetIdx + 1}?</strong></p><div style="display:flex;gap:8px;max-width:260px;margin:0 auto;"><input id="cbat-ans" type="number" placeholder="Enter code" /><button class="btn btn-emerald" onclick="submitCbatMemory()">Check</button></div>`;
+  }
+  document.getElementById("view-cbat").innerHTML = `
+    <div class="card" style="text-align:center;">
+      <h3>CBAT Aptitude Trainer (English)</h3>
+      ${stageHtml}
+    </div>
+    <div class="card">
+      <h3>Recent CBAT Drill Scores</h3>
+      ${state.cbatLogs.length ? `<table><thead><tr><th>Date</th><th>Drill</th><th>Result</th><th>Time</th></tr></thead><tbody>${logRows}</tbody></table>` : `<p style="color:var(--muted);margin:0;">Complete a drill above to start tracking your memory speed & accuracy.</p>`}
+    </div>`;
+}
+
+function startCbatMemory() {
+  cbatGame.nums = Array.from({ length: 8 }, () => Math.floor(10 + Math.random() * 89));
+  cbatGame.targetIdx = Math.floor(Math.random() * 8);
+  cbatGame.phase = "show";
+  renderCbat();
+  setTimeout(() => {
+    cbatGame.phase = "ask";
+    cbatGame.startedAt = Date.now();
+    renderCbat();
+  }, 6000);
+}
+
+function submitCbatMemory() {
+  const ans = parseInt(document.getElementById("cbat-ans").value, 10);
+  const expected = cbatGame.nums[cbatGame.targetIdx];
+  const secs = Math.round((Date.now() - cbatGame.startedAt) / 100) / 10;
+  const ok = ans === expected;
+  state.cbatLogs.unshift({ date: isoDate(0), drill: "Memory Grid", result: ok ? `✓ Correct (${expected})` : `✗ Wrong (${ans} vs ${expected})`, secs });
+  cbatGame.phase = "idle";
+  save(); renderCbat();
+}
+
+function renderErrors() {
+  const rows = state.errors.map(e => `<tr>
+    <td><strong>${e.subject}</strong><br/><span class="task-meta">${e.topic}</span></td>
+    <td>${e.question}<br/><span class="task-meta" style="color:var(--rose)">Wrong: ${e.wrong}</span> • <span class="task-meta" style="color:var(--emerald)">Right: ${e.correct}</span></td>
+    <td><span class="badge b-amber">${e.category}</span></td>
+    <td>${e.revDate}<br/><span class="task-meta">Int: +${e.interval}d</span></td>
+    <td><button class="btn btn-sm btn-emerald" onclick="advanceError('${e.id}')">${e.mastered?"Mastered":"✓ Revised"}</button></td>
+  </tr>`).join("");
+  document.getElementById("view-errors").innerHTML = `
+    <div class="card">
+      <h3>Error Notebook (Auto Spaced Repetition: 1d → 3d → 7d → 14d → 30d)</h3>
+      <div class="form-grid-3">
+        <div><label>Subject</label><select id="er-subj"><option>Mathematics</option><option>General Science / BSE</option><option>ITI Electrician Part B</option><option>Reasoning / GA</option><option>CBAT</option></select></div>
+        <div><label>Topic</label><input id="er-topic" placeholder="e.g., Transformer efficiency" /></div>
+        <div><label>Mistake Category</label><select id="er-cat"><option>Conceptual error</option><option>Calculation error</option><option>Misreading</option><option>Guessing</option><option>Time pressure</option><option>Memory failure</option><option>Lack of practice</option></select></div>
+      </div>
+      <div style="margin-top:8px;"><label>Question</label><input id="er-q" placeholder="Enter the question or concept you missed" /></div>
+      <div class="form-grid" style="margin-top:8px;">
+        <div><label>My Wrong Answer</label><input id="er-w" placeholder="What you chose" /></div>
+        <div><label>Correct Answer / Method</label><input id="er-c" placeholder="Correct answer & quick solving tip" /></div>
+      </div>
+      <button class="btn btn-amber" style="margin-top:10px;" onclick="addErrorCard()">+ Save to Error Notebook</button>
+    </div>
+    <div class="card">
+      <h3>Logged Mistakes (${state.errors.length})</h3>
+      ${state.errors.length ? `<div class="scroll-x"><table><thead><tr><th>Subject / Topic</th><th>Question & Answer</th><th>Category</th><th>Next Revision</th><th></th></tr></thead><tbody>${rows}</tbody></table></div>` : `<p style="color:var(--muted);margin:0;">Every wrong answer logged here is automatically scheduled for spaced repetition.</p>`}
+    </div>`;
+}
+
+function addErrorCard() {
+  const q = document.getElementById("er-q").value.trim();
+  if (!q) return;
+  state.errors.unshift({
+    id: uid("er"), subject: document.getElementById("er-subj").value,
+    topic: document.getElementById("er-topic").value.trim() || "General",
+    category: document.getElementById("er-cat").value, question: q,
+    wrong: document.getElementById("er-w").value.trim() || "—",
+    correct: document.getElementById("er-c").value.trim() || "—",
+    interval: 1, revDate: isoDate(1), mastered: false
+  });
+  save(); renderErrors();
+}
+
+function advanceError(id) {
+  const e = state.errors.find(x => x.id === id);
+  if (!e || e.mastered) return;
+  const seq = [1, 3, 7, 14, 30];
+  const nextIdx = seq.indexOf(e.interval) + 1;
+  if (nextIdx >= seq.length) e.mastered = true;
+  else { e.interval = seq[nextIdx]; e.revDate = isoDate(e.interval); }
+  save(); renderErrors();
+}
+
+function renderAnalytics() {
+  const att = state.tasks.reduce((a,b)=>a+b.attempted,0);
+  const cor = state.tasks.reduce((a,b)=>a+b.correct,0);
+  const inc = state.tasks.reduce((a,b)=>a+b.incorrect,0);
+  const net = calcNet(cor, inc);
+  const neg = Math.round((inc / 3) * 100) / 100;
+  const acc = calcAcc(cor, att);
+  const warnings = getWarnings();
+
+  const subs = ["Mathematics", "Reasoning / GA", "General Science / BSE", "ITI Electrician Part B", "CBAT"];
+  const bars = subs.map((s, i) => {
+    const ts = state.tasks.filter(t => t.subject === s);
+    const a = ts.reduce((x,y)=>x+y.attempted,0), c = ts.reduce((x,y)=>x+y.correct,0);
+    const val = calcAcc(c, a);
+    const y = 20 + i * 34;
+    return `<text x="4" y="${y+14}" fill="var(--muted)" font-size="11">${s.slice(0,16)}</text>
+      <rect x="135" y="${y}" width="210" height="18" rx="5" fill="var(--surface-2)" stroke="var(--border)"/>
+      <rect x="135" y="${y}" width="${Math.round(2.1*val)}" height="18" rx="5" fill="${val<65?"var(--amber)":"var(--emerald)"}"/>
+      <text x="352" y="${y+14}" fill="var(--text)" font-size="11" font-weight="700">${val}%</text>`;
+  }).join("");
+
+  document.getElementById("view-analytics").innerHTML = `
+    <div class="kpi-grid">
+      <div class="kpi"><div class="lbl">Overall Accuracy</div><div class="val" style="color:var(--sky)">${acc}%</div><div class="sub">Correct / Attempted × 100</div></div>
+      <div class="kpi"><div class="lbl">Net Score</div><div class="val" style="color:var(--emerald)">${net}</div><div class="sub">Correct − (Incorrect / 3)</div></div>
+      <div class="kpi"><div class="lbl">Negative Marks</div><div class="val" style="color:var(--rose)">−${neg}</div><div class="sub">${inc} wrong answer(s)</div></div>
+      <div class="kpi"><div class="lbl">Total Attempted</div><div class="val">${att}</div><div class="sub">${cor} correct logged</div></div>
+    </div>
+    <div class="card">
+      <h3>Subject-Wise Accuracy Chart</h3>
+      <div class="scroll-x"><svg viewBox="0 0 400 200" style="width:100%;max-width:640px;">${bars}</svg></div>
+    </div>
+    <div class="card">
+      <h3>Early Warning System</h3>
+      ${warnings.length ? warnings.map(w=>`<div class="warn-banner">⚠ ${w}</div>`).join("") : `<div class="info-banner">No accuracy or neglect warnings right now. Keep maintaining >75% accuracy before attempting more questions.</div>`}
+    </div>`;
+}
+
+function answerAdvisor(q) {
+  const ql = q.toLowerCase();
+  const todayTasks = state.tasks.filter(t => t.date === isoDate(0));
+  const pending = todayTasks.filter(t => t.status !== "Completed");
+  const { score, acc, sylDone } = getReadinessScore();
+  if (ql.includes("today") || ql.includes("study")) {
+    return pending.length ? `Today focus on: ${pending.slice(0,3).map(t=>`${t.subject} (${t.planned}m)`).join(", ")}. Total remaining: ${pending.reduce((a,b)=>a+b.planned,0)} min.` : "All planned tasks for today are complete! Review due Error Notebook cards if you have extra energy.";
+  }
+  if (ql.includes("weak")) {
+    return `Your configured priority/weak subjects are: ${state.profile.weakSubjects.join(", ")}. Current overall accuracy is ${acc}% and syllabus completion is ${sylDone}%.`;
+  }
+  if (ql.includes("ready") || ql.includes("mock")) {
+    return `Your live readiness index is ${score}%. ${score >= 60 ? "You are ready for a timed CBT-1 diagnostic mock — prioritize accuracy over speed." : "Build one more week of steady Math + Electrician + Science practice and log at least 20 error cards before a full mock."}`;
+  }
+  if (ql.includes("pending") || ql.includes("week")) {
+    const overdue = state.tasks.filter(t => t.date <= isoDate(0) && t.status !== "Completed").length;
+    const missed = state.missedTasks.filter(m => !m.resolved).length;
+    return `You have ${overdue} unfinished task(s) through today and ${missed} unresolved missed session(s). Open "Reschedule Missed" to preview a Balanced or Priority-based recovery plan.`;
+  }
+  return `Live Snapshot (${isoDate(0)}): Readiness ${score}%, Overall Accuracy ${acc}%, Syllabus ${sylDone}%, Streak ${computeStreak()} day(s), Mock Tests Logged: ${state.mocks.length}, Active Error Cards: ${state.errors.filter(e=>!e.mastered).length}.`;
+}
+
+function renderAdvisor() {
+  document.getElementById("view-advisor").innerHTML = `
+    <div class="card">
+      <h3>AI Study Advisor (Grounded in Your Real Stored Data)</h3>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+        <button class="btn btn-sm" onclick="askPreset('What should I study today?')">What should I study today?</button>
+        <button class="btn btn-sm" onclick="askPreset('Which subject is my weakest?')">Which subject is weakest?</button>
+        <button class="btn btn-sm" onclick="askPreset('Can I complete pending tasks this week?')">Pending tasks?</button>
+        <button class="btn btn-sm" onclick="askPreset('Am I ready for a mock examination?')">Ready for mock?</button>
+      </div>
+      <div class="chat-box" id="chat-box">${state.chat.map(m=>`<div class="msg ${m.role}">${m.text}</div>`).join("")}</div>
+      <div style="display:flex;gap:8px;">
+        <input id="adv-input" placeholder="Ask about your real progress, accuracy, or schedule..." onkeydown="if(event.key==='Enter')sendAdvisor()" />
+        <button class="btn btn-amber" onclick="sendAdvisor()">Ask</button>
+      </div>
+    </div>`;
+  const cb = document.getElementById("chat-box");
+  if (cb) cb.scrollTop = cb.scrollHeight;
+}
+
+function askPreset(q) { document.getElementById("adv-input").value = q; sendAdvisor(); }
+function sendAdvisor() {
+  const inp = document.getElementById("adv-input");
+  const q = inp.value.trim();
+  if (!q) return;
+  state.chat.push({ role: "user", text: q });
+  state.chat.push({ role: "ai", text: answerAdvisor(q) });
+  inp.value = "";
+  save(); renderAdvisor();
+}
+
+function renderSettings() {
+  document.getElementById("view-settings").innerHTML = `
+    <div class="card">
+      <h3>Candidate Profile & Exam Settings</h3>
+      <div class="form-grid-3">
+        <div><label>Target Exam</label><input id="st-exam" value="${state.profile.exam}" /></div>
+        <div><label>Official Exam Date (Leave blank until notified)</label><input type="date" id="st-date" value="${state.profile.examDate||""}" /></div>
+        <div><label>Qualification / Category</label><input value="${state.profile.qualification} • ${state.profile.category}" disabled /></div>
+      </div>
+      <div class="form-grid-3" style="margin-top:8px;">
+        <div><label>Daily Study Target (min)</label><input type="number" id="st-daily" value="${state.profile.dailyMinutes}" min="60" max="600" /></div>
+        <div><label>Intensive Cap (min)</label><input type="number" id="st-cap" value="${state.profile.intensiveCapMinutes}" min="120" max="660" /></div>
+        <div><label>Daily Reminder Time</label><input type="time" id="st-rem" value="${state.profile.reminderTime}" /></div>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;">
+        <button class="btn btn-amber" onclick="saveSettings()">Save Profile Settings</button>
+        <button class="btn btn-sky" onclick="enableBrowserNotifs()">🔔 Enable Browser Notifications</button>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Data Backup & Sync (Offline-First)</h3>
+      <p class="task-meta" style="margin-top:0;">All records auto-save locally in your browser. Export JSON anytime to move between your POCO X8 Pro, iPad Air M3, and PC. Optional Supabase PostgreSQL + RLS schema is bundled inside the deploy zip (<code>supabase_schema.sql</code>).</p>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button class="btn btn-emerald" onclick="exportJson()">⬇ Export JSON Backup</button>
+        <button class="btn" onclick="document.getElementById('imp-json').click()">⬆ Import Backup</button>
+        <input id="imp-json" type="file" accept=".json" class="hidden" onchange="importJson(event)" />
+        <button class="btn btn-rose" onclick="resetAll()">Reset All Data</button>
+      </div>
+    </div>`;
+}
+
+function saveSettings() {
+  state.profile.exam = document.getElementById("st-exam").value.trim() || "RRB ALP 2027";
+  state.profile.examDate = document.getElementById("st-date").value;
+  state.profile.dailyMinutes = Math.max(60, parseInt(document.getElementById("st-daily").value, 10) || 180);
+  state.profile.intensiveCapMinutes = Math.max(state.profile.dailyMinutes, parseInt(document.getElementById("st-cap").value, 10) || 240);
+  state.profile.reminderTime = document.getElementById("st-rem").value || "06:30";
+  save(); renderSettings(); alert("Settings saved!");
+}
+
+function enableBrowserNotifs() {
+  if (!("Notification" in window)) return alert("Browser notifications are not supported here.");
+  Notification.requestPermission().then(p => {
+    state.profile.notificationsEnabled = p === "granted";
+    save();
+    alert(p === "granted" ? "Browser reminders enabled!" : "Permission denied.");
+  });
+}
+
+function exportJson() {
+  const blob = new Blob([JSON.stringify(state, null, 2)], { type: "application/json" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "alp_commander_2027_backup_" + isoDate(0) + ".json";
+  a.click();
+}
+
+function importJson(e) {
+  const f = e.target.files[0]; if (!f) return;
+  const r = new FileReader();
+  r.onload = ev => {
+    try { state = Object.assign(state, JSON.parse(ev.target.result)); save(); renderAll(); alert("Backup restored!"); }
+    catch (err) { alert("Invalid JSON file."); }
+  };
+  r.readAsText(f);
+}
+
+function resetAll() {
+  if (!confirm("Reset all ALP COMMANDER 2027 local data?")) return;
+  localStorage.removeItem("alp_commander_2027_v1");
+  location.re
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js").catch(() => {});
+  });
+}
+
+load();
+}
+
+function renderView(id) {
+  const map = {
+    dashboard: renderDashboard, planner: renderPlanner, calendar: renderCalendar,
+    syllabus: renderSyllabus, subjects: renderSubjects, mocks: renderMocks,
+    cbat: renderCbat, errors: renderErrors, analytics: renderAnalytics,
+    advisor: renderAdvisor, settings: renderSettings
+  };
+  if (map[id]) map[id]();
+}
+
+function renderAll() { renderNav(); renderView(state.view); }
+
+load();
+ensureTodayTasks();
+renderNav();
+go(state.view || "dashboard");
+</script>
+</body>
+</html>
